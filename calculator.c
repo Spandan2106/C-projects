@@ -24,6 +24,8 @@ int multiply(int a, int b) {
             printf("Result: %d\n", modulus(a, b));
             break;
             printf("Result: %d\n", power(a, b));
+            break;
+        default:
             printf("Invalid choice.\n");
     }
     

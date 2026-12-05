@@ -10,7 +10,6 @@ int subtract(int a, int b) {
 }
     if (b == 0) {
         return 0; // Return 0 or handle error as needed
-}
     if (b == 0) {
         printf("Error: Division by zero is not allowed.\n");
     }

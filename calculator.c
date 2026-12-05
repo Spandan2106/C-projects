@@ -5,6 +5,7 @@ int multiply(int a, int b) {
         return 0; // Return 0 or handle error as needed
 }
         return 0; // Return 0 or handle error as needed
+    return (int)pow(base, exp);
 {
         case 2:
             break;

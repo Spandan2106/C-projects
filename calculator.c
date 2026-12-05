@@ -13,7 +13,6 @@ int subtract(int a, int b) {
         printf("Error: Division by zero is not allowed.\n");
     }
 int power(int base, int exp) {
-    return (int)pow(base, exp);
 }
 int main()
 {

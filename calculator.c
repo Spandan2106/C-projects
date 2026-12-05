@@ -33,6 +33,7 @@ int main()
     printf("2. Subtract\n");
     printf("4. Divide\n");
     printf("6. Power\n");
+    
     scanf("%d", &choice);
     
     switch (choice) {

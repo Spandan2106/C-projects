@@ -40,6 +40,7 @@ int main()
             break;
             break;
         case 4:
+            printf("Result: %d\n", divide(a, b));
             break;
         case 5:
             printf("Result: %d\n", modulus(a, b));

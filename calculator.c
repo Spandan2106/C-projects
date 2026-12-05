@@ -25,6 +25,9 @@ int modulus(int a, int b) {
 }
 int main()
 {
+    int a, b, choice;
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
     
     printf("1. Sum\n");
     printf("2. Subtract\n");

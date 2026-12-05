@@ -7,7 +7,6 @@ int sum(int a, int b) {
 int subtract(int a, int b) {
     return a - b;
 }
-}
     if (b == 0) {
     if (b == 0) {
         printf("Error: Division by zero is not allowed.\n");

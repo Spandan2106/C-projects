@@ -53,7 +53,6 @@ int main()
             printf("Result: %d\n", multiply(a, b));
         case 4:
             printf("Result: %d\n", divide(a, b));
-            break;
             printf("Result: %d\n", modulus(a, b));
         case 6:
             printf("Result: %d\n", power(a, b));

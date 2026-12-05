@@ -34,6 +34,8 @@ int main()
     printf("4. Divide\n");
     printf("6. Power\n");
     scanf("%d", &choice);
+    
+    switch (choice) {
         case 1:
             printf("Result: %d\n", sum(a, b));
             break;

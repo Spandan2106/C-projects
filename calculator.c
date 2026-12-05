@@ -50,7 +50,6 @@ int main()
         case 2:
             printf("Result: %d\n", subtract(a, b));
             break;
-        case 3:
             printf("Result: %d\n", multiply(a, b));
             break;
         case 4:

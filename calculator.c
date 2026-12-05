@@ -58,7 +58,6 @@ int main()
         case 6:
             printf("Result: %d\n", power(a, b));
             break;
-            printf("Invalid choice.\n");
     }
     
     return 0;

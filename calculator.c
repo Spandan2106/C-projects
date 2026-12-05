@@ -5,6 +5,7 @@ int multiply(int a, int b) {
         return 0; // Return 0 or handle error as needed
 }
         return 0; // Return 0 or handle error as needed
+{
         case 2:
             break;
             break;

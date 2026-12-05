@@ -12,6 +12,7 @@ int multiply(int a, int b) {
 }
 int divide(int a, int b) {
     if (b == 0) {
+        printf("Error: Division by zero is not allowed.\n");
         return 0; // Return 0 or handle error as needed
     }
     return a / b;
@@ -20,7 +21,10 @@ int modulus(int a, int b) {
     if (b == 0) {
         printf("Error: Division by zero is not allowed.\n");
         return 0; // Return 0 or handle error as needed
+    }
+    return a % b;
 }
+int power(int base, int exp) {
     return (int)pow(base, exp);
 }
 int main()
@@ -29,9 +33,12 @@ int main()
     printf("Enter two integers: ");
     scanf("%d %d", &a, &b);
     
+    printf("Choose an operation:\n");
     printf("1. Sum\n");
     printf("2. Subtract\n");
+    printf("3. Multiply\n");
     printf("4. Divide\n");
+    printf("5. Modulus\n");
     printf("6. Power\n");
     
     scanf("%d", &choice);

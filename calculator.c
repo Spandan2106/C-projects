@@ -45,7 +45,6 @@ int main()
     
     switch (choice) {
         case 1:
-            break;
         case 2:
             printf("Result: %d\n", subtract(a, b));
             break;

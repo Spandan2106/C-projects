@@ -23,6 +23,7 @@ int multiply(int a, int b) {
             break;
             printf("Result: %d\n", modulus(a, b));
             break;
+        case 6:
             printf("Result: %d\n", power(a, b));
             break;
         default:

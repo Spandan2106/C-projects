@@ -14,7 +14,6 @@ int subtract(int a, int b) {
     if (b == 0) {
         printf("Error: Division by zero is not allowed.\n");
     }
-    return a % b;
 }
 int power(int base, int exp) {
     return (int)pow(base, exp);

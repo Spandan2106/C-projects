@@ -9,6 +9,7 @@ int multiply(int a, int b) {
     return (int)pow(base, exp);
 {
     
+    printf("1. Sum\n");
     printf("2. Subtract\n");
     printf("4. Divide\n");
     printf("6. Power\n");

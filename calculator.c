@@ -36,6 +36,7 @@ int main()
     scanf("%d", &choice);
         case 1:
             printf("Result: %d\n", sum(a, b));
+            break;
         case 2:
             printf("Result: %d\n", subtract(a, b));
             break;

@@ -41,6 +41,7 @@ int main()
             break;
         case 4:
             break;
+        case 5:
             printf("Result: %d\n", modulus(a, b));
             break;
         case 6:

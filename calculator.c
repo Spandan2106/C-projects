@@ -25,6 +25,7 @@ int multiply(int a, int b) {
             break;
             printf("Result: %d\n", power(a, b));
             printf("Invalid choice.\n");
+    }
     
     return 0;
 }

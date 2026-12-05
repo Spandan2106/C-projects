@@ -10,6 +10,7 @@ int multiply(int a, int b) {
 {
     
         case 1:
+            printf("Result: %d\n", sum(a, b));
         case 2:
             break;
             break;

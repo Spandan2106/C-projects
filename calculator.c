@@ -57,7 +57,6 @@ int main()
             printf("Result: %d\n", divide(a, b));
             break;
             printf("Result: %d\n", modulus(a, b));
-            break;
         case 6:
             printf("Result: %d\n", power(a, b));
             break;

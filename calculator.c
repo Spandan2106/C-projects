@@ -12,7 +12,6 @@ int sum(int a, int b) {
 int main()
 {
     int a, b, choice;
-    printf("Enter two integers: ");
     scanf("%d %d", &a, &b);
     
     printf("Choose an operation:\n");

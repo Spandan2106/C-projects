@@ -8,6 +8,7 @@ int multiply(int a, int b) {
 }
     return (int)pow(base, exp);
 {
+    
         case 2:
             break;
             break;

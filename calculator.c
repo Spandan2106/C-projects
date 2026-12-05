@@ -1,1 +1,2 @@
 int subtract(int a, int b) {
+        return 0; // Return 0 or handle error as needed

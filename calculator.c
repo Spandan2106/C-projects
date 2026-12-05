@@ -37,6 +37,7 @@ int main()
         case 1:
             printf("Result: %d\n", sum(a, b));
         case 2:
+            printf("Result: %d\n", subtract(a, b));
             break;
         case 3:
             printf("Result: %d\n", multiply(a, b));

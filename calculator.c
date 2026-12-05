@@ -13,7 +13,6 @@ int divide(int a, int b) {
         printf("Error: Division by zero is not allowed.\n");
         return 0; // Return 0 or handle error as needed
 }
-int modulus(int a, int b) {
     if (b == 0) {
         printf("Error: Division by zero is not allowed.\n");
         return 0; // Return 0 or handle error as needed

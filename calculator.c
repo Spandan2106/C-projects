@@ -50,7 +50,6 @@ int main()
             printf("Result: %d\n", subtract(a, b));
             break;
             printf("Result: %d\n", multiply(a, b));
-            printf("Result: %d\n", divide(a, b));
             printf("Result: %d\n", modulus(a, b));
         case 6:
             break;

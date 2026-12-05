@@ -38,6 +38,8 @@ int main()
             printf("Result: %d\n", sum(a, b));
         case 2:
             break;
+        case 3:
+            printf("Result: %d\n", multiply(a, b));
             break;
         case 4:
             printf("Result: %d\n", divide(a, b));

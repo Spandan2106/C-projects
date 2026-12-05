@@ -10,6 +10,7 @@ int multiply(int a, int b) {
 {
     
     printf("6. Power\n");
+    scanf("%d", &choice);
         case 1:
             printf("Result: %d\n", sum(a, b));
         case 2:

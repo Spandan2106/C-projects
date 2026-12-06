@@ -7,7 +7,6 @@ struct Contact {
     char phone[20];
 };
 
-void addContact() {
     FILE *fp = fopen("contacts.txt", "a");
     if (fp == NULL) {
         printf("Error opening file!\n");

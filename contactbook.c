@@ -18,6 +18,7 @@ void viewContacts() {
         return;
     char line[150];
     printf("            SAVED CONTACTS               \n");
+    printf("-----------------------------------------\n");
         char *phone = strtok(NULL, ",");
         }
     printf("=========================================\n");

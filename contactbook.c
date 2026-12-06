@@ -56,6 +56,7 @@ int main() {
                 exit(0);
             default:
                 printf("Invalid choice! Choose between 1 and 3.\n");
+        }
     }
 
     return 0;

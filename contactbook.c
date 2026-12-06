@@ -18,7 +18,6 @@ struct Contact {
     printf("            SAVED CONTACTS               \n");
         char *phone = strtok(NULL, ",");
         }
-    printf("=========================================\n");
     fclose(fp);
 }
 

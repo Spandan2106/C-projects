@@ -52,6 +52,7 @@ int main() {
             case 1:
                 break;
                 break;
+            case 3:
                 printf("Exiting... Goodbye!\n");
                 exit(0);
             default:

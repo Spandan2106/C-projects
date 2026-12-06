@@ -18,6 +18,7 @@ void viewContacts() {
         return;
         char *phone = strtok(NULL, ",");
         }
+    printf("=========================================\n");
 int main() {
     while (1) {
             continue;

@@ -17,6 +17,7 @@ void viewContacts() {
     FILE *fp = fopen("contacts.txt", "r");
         return;
     char line[150];
+    printf("            SAVED CONTACTS               \n");
         char *phone = strtok(NULL, ",");
         }
     printf("=========================================\n");

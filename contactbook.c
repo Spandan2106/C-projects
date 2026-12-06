@@ -14,7 +14,6 @@ struct Contact {
         return;
             case 1:
                 break;
-            case 3:
                 printf("Exiting... Goodbye!\n");
             default:
                 printf("Invalid choice! Choose between 1 and 3.\n");

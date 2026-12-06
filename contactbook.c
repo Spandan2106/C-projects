@@ -17,7 +17,6 @@ struct Contact {
         return;
     printf("            SAVED CONTACTS               \n");
         char *phone = strtok(NULL, ",");
-    int choice;
     while (1) {
         printf("\n=== CONTACT MANAGEMENT SYSTEM ===\n");
         printf("1. Add Contact\n");

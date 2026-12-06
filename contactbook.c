@@ -47,6 +47,7 @@ int main() {
     while (1) {
         printf("2. View All Contacts\n");
 
+            while (getchar() != '\n');
             continue;
         }
 

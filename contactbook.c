@@ -16,7 +16,6 @@ struct Contact {
 }
         return;
     printf("            SAVED CONTACTS               \n");
-        printf("2. View All Contacts\n");
         if (scanf("%d", &choice) != 1) {
             printf("Invalid input. Please enter a number.\n");
             while (getchar() != '\n');

@@ -17,7 +17,6 @@ struct Contact {
         return;
     printf("            SAVED CONTACTS               \n");
     printf("Name\t\tPhone\t\tEmail\n");
-    printf("-----------------------------------------\n");
 
     while (fgets(line, sizeof(line), fp)) {
         char *name = strtok(line, ",");

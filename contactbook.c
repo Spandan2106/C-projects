@@ -17,7 +17,6 @@ struct Contact {
         return;
     printf("            SAVED CONTACTS               \n");
     while (1) {
-        printf("1. Add Contact\n");
         printf("2. View All Contacts\n");
         printf("3. Exit\n");
         printf("Choose an option: ");

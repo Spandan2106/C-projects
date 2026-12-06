@@ -17,7 +17,6 @@ struct Contact {
     FILE *fp = fopen("contacts.txt", "r");
         printf("\nNo contacts found.\n");
         return;
-    }
 
     char line[150];
     printf("\n=========================================\n");

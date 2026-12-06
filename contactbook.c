@@ -16,7 +16,6 @@ struct Contact {
 }
         return;
     printf("            SAVED CONTACTS               \n");
-            printf("Invalid input. Please enter a number.\n");
             case 1:
                 break;
             case 2:

@@ -12,6 +12,7 @@ struct Contact {
     printf("Enter Name: ");
     scanf("%s", c.email);
 
+    printf("\n[Contact successfully saved!]\n");
         return;
             continue;
         }

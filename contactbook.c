@@ -16,6 +16,7 @@ struct Contact {
 void viewContacts() {
     FILE *fp = fopen("contacts.txt", "r");
         return;
+int main() {
     while (1) {
             continue;
         }

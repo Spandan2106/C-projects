@@ -80,7 +80,6 @@ int main() {
                 printf("Exiting... Goodbye!\n");
             default:
                 printf("Invalid choice! Choose between 1 and 3.\n");
-        }
     }
 
     return 0;

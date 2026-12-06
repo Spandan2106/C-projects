@@ -14,7 +14,6 @@ struct Contact {
     printf("Enter Name: ");
     scanf("%s", c.email);
 
-    fclose(fp);
 }
 void viewContacts() {
     FILE *fp = fopen("contacts.txt", "r");

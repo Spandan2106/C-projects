@@ -70,7 +70,6 @@ int main() {
             continue;
         }
 
-        switch (choice) {
             case 1:
                 addContact();
                 break;

@@ -11,6 +11,7 @@ struct Contact {
     if (fp == NULL) {
 
         return;
+            continue;
             case 1:
                 break;
                 printf("Exiting... Goodbye!\n");

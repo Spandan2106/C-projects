@@ -18,7 +18,6 @@ struct Contact {
     printf("            SAVED CONTACTS               \n");
         if (scanf("%d", &choice) != 1) {
             printf("Invalid input. Please enter a number.\n");
-            while (getchar() != '\n');
             continue;
         }
 

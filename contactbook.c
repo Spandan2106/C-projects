@@ -50,6 +50,7 @@ int main() {
             continue;
         }
             case 1:
+                addContact();
                 break;
             case 2:
                 viewContacts();

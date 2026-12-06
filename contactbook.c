@@ -19,7 +19,6 @@ struct Contact {
         char *phone = strtok(NULL, ",");
         char *email = strtok(NULL, "\n");
         if (name && phone && email) {
-            printf("%s\t%s\t%s\n", name, phone, email);
         }
     }
     printf("=========================================\n");

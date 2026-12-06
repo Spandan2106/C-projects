@@ -15,7 +15,6 @@ struct Contact {
     scanf(" %[^\n]s", c.name); // Reads string with spaces
     scanf("%s", c.email);
 
-    fprintf(fp, "%s,%s,%s\n", c.name, c.phone, c.email);
     fclose(fp);
 }
 

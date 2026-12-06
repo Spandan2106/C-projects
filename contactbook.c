@@ -16,7 +16,6 @@ struct Contact {
         return;
     printf("            SAVED CONTACTS               \n");
             case 1:
-                break;
                 viewContacts();
                 break;
             case 3:

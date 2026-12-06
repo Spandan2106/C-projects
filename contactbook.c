@@ -15,7 +15,6 @@ struct Contact {
     scanf("%s", c.email);
 
 }
-void viewContacts() {
     FILE *fp = fopen("contacts.txt", "r");
         printf("\nNo contacts found.\n");
         return;

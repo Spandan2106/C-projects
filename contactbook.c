@@ -13,6 +13,7 @@ struct Contact {
     scanf("%s", c.email);
 
     printf("\n[Contact successfully saved!]\n");
+void viewContacts() {
     FILE *fp = fopen("contacts.txt", "r");
         return;
             continue;

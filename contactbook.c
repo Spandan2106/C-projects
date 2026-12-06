@@ -18,6 +18,7 @@ void viewContacts() {
         return;
     char line[150];
     printf("            SAVED CONTACTS               \n");
+    printf("=========================================\n");
     printf("Name\t\tPhone\t\tEmail\n");
     printf("-----------------------------------------\n");
     while (fgets(line, sizeof(line), fp)) {

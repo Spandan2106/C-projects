@@ -12,6 +12,7 @@ struct Contact {
 
         return;
             continue;
+        }
             case 1:
                 break;
                 printf("Exiting... Goodbye!\n");

@@ -16,7 +16,6 @@ struct Contact {
 }
         return;
 
-    char line[150];
     printf("\n=========================================\n");
     printf("            SAVED CONTACTS               \n");
     printf("=========================================\n");

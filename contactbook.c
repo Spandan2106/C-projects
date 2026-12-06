@@ -21,6 +21,7 @@ void viewContacts() {
     printf("=========================================\n");
 int main() {
     while (1) {
+
             continue;
         }
             case 1:

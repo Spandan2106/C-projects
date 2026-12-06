@@ -16,6 +16,7 @@ struct Contact {
 void viewContacts() {
     FILE *fp = fopen("contacts.txt", "r");
         return;
+
     char line[150];
     printf("\n=========================================\n");
     printf("            SAVED CONTACTS               \n");

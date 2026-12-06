@@ -14,7 +14,6 @@ struct Contact {
     printf("Enter Name: ");
 }
         return;
-    printf("            SAVED CONTACTS               \n");
             case 1:
                 viewContacts();
                 break;

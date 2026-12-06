@@ -14,7 +14,6 @@ struct Contact {
 }
         return;
             case 1:
-                viewContacts();
                 break;
             case 3:
                 printf("Exiting... Goodbye!\n");

@@ -18,6 +18,7 @@ void addContact() {
     printf("Enter Name: ");
     scanf(" %[^\n]s", c.name); // Reads string with spaces
     printf("Enter Phone Number: ");
+    scanf("%s", c.phone);
     scanf("%s", c.email);
 
     printf("\n[Contact successfully saved!]\n");

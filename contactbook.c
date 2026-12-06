@@ -10,7 +10,6 @@ struct Contact {
     FILE *fp = fopen("contacts.txt", "a");
     if (fp == NULL) {
         printf("Error opening file!\n");
-        return;
     }
 
     printf("Enter Name: ");

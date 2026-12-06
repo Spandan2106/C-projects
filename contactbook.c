@@ -21,6 +21,7 @@ void viewContacts() {
     printf("=========================================\n");
     printf("Name\t\tPhone\t\tEmail\n");
     printf("-----------------------------------------\n");
+
     while (fgets(line, sizeof(line), fp)) {
         char *phone = strtok(NULL, ",");
         }

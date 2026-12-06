@@ -17,7 +17,6 @@ struct Contact {
         return;
     printf("\n=========================================\n");
     printf("            SAVED CONTACTS               \n");
-    printf("=========================================\n");
     printf("Name\t\tPhone\t\tEmail\n");
     printf("-----------------------------------------\n");
 

@@ -16,7 +16,6 @@ struct Contact {
 }
         return;
     printf("            SAVED CONTACTS               \n");
-
         char *phone = strtok(NULL, ",");
         char *email = strtok(NULL, "\n");
         if (name && phone && email) {

@@ -15,7 +15,6 @@ struct Contact {
 
     printf("Enter Name: ");
     scanf(" %[^\n]s", c.name); // Reads string with spaces
-    printf("Enter Phone Number: ");
     scanf("%s", c.phone);
     printf("Enter Email: ");
     scanf("%s", c.email);

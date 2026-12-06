@@ -5,7 +5,6 @@
 struct Contact {
     char name[50];
     char phone[20];
-    char email[50];
 };
 
 void addContact() {

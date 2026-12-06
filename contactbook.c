@@ -11,7 +11,6 @@ struct Contact {
     if (fp == NULL) {
 
     printf("Enter Name: ");
-}
         return;
             case 1:
                 break;

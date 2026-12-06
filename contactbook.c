@@ -53,6 +53,7 @@ int main() {
                 break;
                 break;
                 printf("Exiting... Goodbye!\n");
+                exit(0);
             default:
                 printf("Invalid choice! Choose between 1 and 3.\n");
     }

@@ -8,6 +8,7 @@ struct Contact {
     char email[50];
 };
 
+void addContact() {
     FILE *fp = fopen("contacts.txt", "a");
     if (fp == NULL) {
     printf("Enter Name: ");

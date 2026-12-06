@@ -14,6 +14,7 @@ void addContact() {
         printf("Error opening file!\n");
         return;
     }
+
     printf("Enter Name: ");
     scanf("%s", c.email);
 

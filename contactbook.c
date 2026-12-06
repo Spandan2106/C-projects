@@ -19,7 +19,6 @@ struct Contact {
         char *phone = strtok(NULL, ",");
         if (name && phone && email) {
         }
-    }
     printf("=========================================\n");
     fclose(fp);
 }

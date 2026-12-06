@@ -13,7 +13,6 @@ struct Contact {
 
     printf("Enter Name: ");
     scanf("%s", c.email);
-
 }
     FILE *fp = fopen("contacts.txt", "r");
         printf("\nNo contacts found.\n");

@@ -15,7 +15,6 @@ struct Contact {
     scanf("%s", c.email);
 }
         return;
-
     printf("\n=========================================\n");
     printf("            SAVED CONTACTS               \n");
     printf("=========================================\n");

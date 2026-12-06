@@ -11,6 +11,7 @@ struct Contact {
 void addContact() {
     FILE *fp = fopen("contacts.txt", "a");
     if (fp == NULL) {
+    }
     printf("Enter Name: ");
     scanf("%s", c.email);
 

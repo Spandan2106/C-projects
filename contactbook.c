@@ -77,6 +77,5 @@ int main() {
                 viewContacts();
                 printf("Exiting... Goodbye!\n");
         }
-
     return 0;
 }

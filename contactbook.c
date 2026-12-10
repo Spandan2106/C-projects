@@ -6,3 +6,4 @@
         return;
     }
 
+    printf("Enter Name: ");

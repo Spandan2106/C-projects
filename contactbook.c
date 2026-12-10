@@ -36,7 +36,6 @@ void viewContacts() {
 
     char line[150];
     printf("\n=========================================\n");
-    fclose(fp);
 }
 
 int main() {

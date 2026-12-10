@@ -21,3 +21,4 @@
 void viewContacts() {
     FILE *fp = fopen("contacts.txt", "r");
     if (fp == NULL) {
+        printf("\nNo contacts found.\n");

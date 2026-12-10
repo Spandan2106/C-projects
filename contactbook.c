@@ -17,3 +17,4 @@
     fclose(fp);
     printf("\n[Contact successfully saved!]\n");
 }
+

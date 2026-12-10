@@ -17,7 +17,6 @@ void addContact() {
     }
     printf("Enter Name: ");
     scanf(" %[^\n]s", c.name); // Reads string with spaces
-    scanf("%s", c.phone);
         printf("\nNo contacts found.\n");
         return;
     }

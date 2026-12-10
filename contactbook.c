@@ -18,3 +18,4 @@
     printf("\n[Contact successfully saved!]\n");
 }
 
+void viewContacts() {

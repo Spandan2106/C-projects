@@ -41,7 +41,6 @@ void addContact() {
         switch (choice) {
             case 1:
                 addContact();
-                break;
                 viewContacts();
                 printf("Exiting... Goodbye!\n");
         }

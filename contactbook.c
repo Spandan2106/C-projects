@@ -8,3 +8,4 @@
 
     printf("Enter Name: ");
     scanf(" %[^\n]s", c.name); // Reads string with spaces
+    printf("Enter Phone Number: ");

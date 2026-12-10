@@ -18,7 +18,6 @@ void addContact() {
     printf("Enter Name: ");
     scanf(" %[^\n]s", c.name); // Reads string with spaces
     scanf("%s", c.phone);
-
 void viewContacts() {
     FILE *fp = fopen("contacts.txt", "r");
     if (fp == NULL) {

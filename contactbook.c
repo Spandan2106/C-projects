@@ -36,7 +36,6 @@ void viewContacts() {
 
     char line[150];
     printf("\n=========================================\n");
-        if (name && phone && email) {
             printf("%s\t%s\t%s\n", name, phone, email);
         }
     }

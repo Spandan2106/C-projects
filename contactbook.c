@@ -13,3 +13,4 @@
     printf("Enter Email: ");
     scanf("%s", c.email);
 
+}

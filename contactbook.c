@@ -17,7 +17,6 @@ void addContact() {
     }
     printf("Enter Name: ");
     scanf(" %[^\n]s", c.name); // Reads string with spaces
-        return;
 
     char line[150];
     printf("\n=========================================\n");

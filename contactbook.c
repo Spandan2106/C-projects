@@ -10,3 +10,4 @@
     scanf(" %[^\n]s", c.name); // Reads string with spaces
     printf("Enter Phone Number: ");
     scanf("%s", c.phone);
+    scanf("%s", c.email);

@@ -77,7 +77,6 @@ int main() {
                 viewContacts();
             case 3:
                 printf("Exiting... Goodbye!\n");
-                printf("Invalid choice! Choose between 1 and 3.\n");
         }
     }
 

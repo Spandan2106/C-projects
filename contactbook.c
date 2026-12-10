@@ -14,4 +14,5 @@
     scanf("%s", c.email);
 
     fprintf(fp, "%s,%s,%s\n", c.name, c.phone, c.email);
+    printf("\n[Contact successfully saved!]\n");
 }

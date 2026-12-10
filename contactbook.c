@@ -73,7 +73,6 @@ int main() {
             case 1:
                 addContact();
                 break;
-            case 2:
                 viewContacts();
                 printf("Exiting... Goodbye!\n");
         }

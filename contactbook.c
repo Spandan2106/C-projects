@@ -23,3 +23,4 @@ void viewContacts() {
     if (fp == NULL) {
         printf("\nNo contacts found.\n");
         return;
+    }

@@ -17,7 +17,6 @@ void addContact() {
     }
     printf("Enter Name: ");
     scanf(" %[^\n]s", c.name); // Reads string with spaces
-    int choice;
 
     while (1) {
         printf("\n=== CONTACT MANAGEMENT SYSTEM ===\n");

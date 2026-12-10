@@ -19,3 +19,4 @@
 }
 
 void viewContacts() {
+    FILE *fp = fopen("contacts.txt", "r");

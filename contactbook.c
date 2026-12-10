@@ -13,4 +13,5 @@
     printf("Enter Email: ");
     scanf("%s", c.email);
 
+    fprintf(fp, "%s,%s,%s\n", c.name, c.phone, c.email);
 }

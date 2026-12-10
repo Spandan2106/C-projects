@@ -75,7 +75,6 @@ int main() {
                 break;
             case 2:
                 viewContacts();
-                break;
             case 3:
                 printf("Exiting... Goodbye!\n");
                 exit(0);

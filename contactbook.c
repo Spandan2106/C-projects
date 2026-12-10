@@ -36,7 +36,6 @@ void viewContacts() {
 
     char line[150];
     printf("\n=========================================\n");
-
     while (fgets(line, sizeof(line), fp)) {
         char *name = strtok(line, ",");
         char *phone = strtok(NULL, ",");

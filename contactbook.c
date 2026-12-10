@@ -14,7 +14,6 @@ void addContact() {
     if (fp == NULL) {
         printf("Error opening file!\n");
         return;
-    }
     printf("Enter Name: ");
     scanf(" %[^\n]s", c.name); // Reads string with spaces
         printf("2. View All Contacts\n");
